@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+.venv/
+
+# Environment variables (contains API keys)
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# OS
+.DS_Store
+
+# Build output
+dist/
